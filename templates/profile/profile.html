@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+</head>
+<body>
+    <h1>Profile of {{ profile.name }}</h1>
+    <img src="{{ profile.picture.url }}" alt="Profile Picture">
+    <p>Bio: {{ profile.bio }}</p>
+    <p>Birth Date: {{ profile.birth_date }}</p>
+    <p>Location: {{ profile.location }}</p>
+    <p>Job Status: {{ profile.job_status }}</p>
+    <a href="{% url 'app_name:edit_profile' profile.pk %}">Edit Profile</a>
+</body>
+</html>
